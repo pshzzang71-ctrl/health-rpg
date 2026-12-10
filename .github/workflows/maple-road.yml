@@ -51,6 +51,6 @@ jobs:
         run: |
           gh release delete maple-road --yes --cleanup-tag || true
           gh release create maple-road maple-road.apk \
-            --title "끝없는 단풍길 모험 앱 (최신)" \
+            --title "무한 원정기 앱 (최신)" \
             --notes "휴대폰에서 아래 maple-road.apk 를 눌러 내려받고 설치하세요. 기존 앱 위에 덮어 설치하면 기록이 유지됩니다. (빌드: ${GITHUB_SHA::7})" \
             --latest=false

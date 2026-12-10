@@ -42,9 +42,9 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
 
         val root = FrameLayout(this)
-        root.setBackgroundColor(Color.parseColor("#3A2416"))
+        root.setBackgroundColor(Color.parseColor("#0B0807"))
         webView = WebView(this)
-        webView.setBackgroundColor(Color.parseColor("#3A2416"))
+        webView.setBackgroundColor(Color.parseColor("#0B0807"))
         root.addView(webView, ViewGroup.LayoutParams(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT))
         setContentView(root)
 
