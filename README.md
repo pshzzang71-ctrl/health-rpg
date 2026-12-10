@@ -13,3 +13,9 @@
 3. 새 버전이 나오면 같은 방법으로 덮어 설치하면 기록이 유지됩니다.
 
 ※ `android/app/healthrpg-key.p12` 는 앱 서명 키입니다. 지우거나 바꾸면 덮어 설치가 안 됩니다.
+
+## 끝없는 단풍길 모험 (maple-road/)
+메이플풍 자동전투 무한 로그라이크. `maple-road/android/app/src/main/assets/index.html` 이 게임 본체입니다.
+이 폴더가 바뀌면 GitHub Actions가 APK를 만들어 **Releases → maple-road** 에 올립니다.
+- 휴대폰 설치: https://github.com/pshzzang71-ctrl/health-rpg/releases/download/maple-road/maple-road.apk
+- ※ `maple-road/android/app/mapleroad-key.p12` 는 앱 서명 키입니다. 지우거나 바꾸지 마세요.
